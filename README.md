@@ -76,4 +76,6 @@ ViGEmBus: (Original) - Github [nefarius]
 
 ## Distribution
 
-Included are third-party license notices for RB4InstrumentMapper and ViGEm Client; retain those notices with the package. This repository is open source and includes a LICENSE for clarity on how you can reuse and distribute this software...
+This repository is open source and includes an MIT LICENSE for clarity on how you can reuse and distribute this software...
+
+Included are third-party license notices for RB4InstrumentMapper and ViGEm Client. You must retain those notices within the package when modifying or redistributing. 
