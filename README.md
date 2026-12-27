@@ -56,7 +56,9 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 ## Requirements
 
 - Windows 11 OS
-- IN THE CASE THAT CONTROLLER INPUT ONLY WORKS WHEN RHYTHM INPUT IS THE FOCUSED APPLICATION, "WINDOWS GAME-INPUT REDISTRIBUTABLE" [NOT TO BE CONFUSED WITH "WINDOWS GAME-INPUT"] MUST BE UNINSTALLED VIA CONTROL PANEL PROGRAMS LIST!!!
+- "WINDOWS GAME-INPUT REDISTRIBUTABLE" [NOT TO BE CONFUSED WITH "WINDOWS GAME-INPUT"] MUST BE UNINSTALLED VIA CONTROL PANEL PROGRAMS LIST IF... 
+
+   [Your controller is not showing inputs specifically when the Rhythm Input application is minimized / unfocused]
 
 ## Download
 
