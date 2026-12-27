@@ -1,0 +1,94 @@
+Rhythm Input V1.0 for Windows x64
+
+Getting started
+1. Extract the entire ZIP into a regular folder.
+2. Open Rhythm Input.exe from that folder.
+3. If prompted, approve installation of the bundled ViGEmBus driver. Windows
+   may ask for administrator permission. ViGEmBus provides the virtual Xbox 360
+   controller that games see.
+4. Connect your instrument and open Instruments to find its receiver and driver
+   requirements.
+
+On a new Windows user account, Rhythm Input starts with its defaults and shows
+the first-use gem hint. Settings and profiles are saved for that Windows user.
+Existing Rhythm Input users keep their previous settings.
+
+Windows compatibility
+This build's Xbox GameInput path was verified on Windows 11 23H2 x64, build
+22631.6199, with GameInputInbox.dll version 0.2309.22621.6199. The app checks the
+DLL itself. Other Windows builds may pass if they have the same verified file.
+Keep gameinput.dll beside Rhythm Input.exe. It belongs in the application
+folder. Do not copy it into Windows or a game folder.
+
+
+Instruments
+Select the arrow for presets or double-click the rate for a whole number
+from 1 to 9999 Hz. Enter saves and Esc cancels. The default for each model
+is marked (DEFAULT). Existing per-model preferences are retained. The
+three RiffMaster entries default to 250 Hz. Xbox One RB4 Stratocaster,
+Jaguar and both drum kits default to 125 Hz. Average polling wait is
+500 divided by Hz in milliseconds, assuming input arrives uniformly.
+This is only one part of input delay. Higher settings can increase CPU
+usage and cannot speed up the physical receiver. Windows scheduling can
+limit the achieved rate. Guitar Hero Live and legacy reports work on arrival.
+The app checks rates at connection and writes results to the capture log.
+Open Logs.cmd opens the folder. Reads can include repeated GameInput data.
+
+Use the official wireless receiver for RiffMaster. USB service mode is
+unsupported. PlayStation support is experimental. Choose Continue and turn
+Mappings ON. OFF stops retries and releases access. Shared access can
+produce duplicate inputs. RB4 Xbox One guitars and drums require an Xbox
+Wireless Adapter for Windows.
+
+Xbox 360 models
+Open Instruments and select List beside Legacy Guitars & Drums. The Mad Catz
+Wireless Legacy Game Controller Adapter (0738:4164) identifies instrument
+types, not exact models. Compatibility is based on the official chart.
+https://www.epicgames.com/help/c-42381244/c-40705004/a16299036
+Double kick and the PDP Wired Legacy Adapter are unsupported.
+
+The Mad Catz adapter and Xbox One Guitar Hero Live dongle (1430:079B)
+require WinUSB for capture. If asked, close other games first. Choosing No
+leaves the driver unchanged. Approving can temporarily interrupt Xbox access.
+For either adapter switched by this session, approve Windows elevation
+once. Keep the adapter connected during the driver change. WinUSB remains
+installed when Rhythm Input closes. Use REVERT TO XBOX DRIVER to switch
+back. If restoration fails, reconnect and try again. Restart Windows if
+the driver requires it.
+
+Mapping
+Use Remap for one input. Remap Instrument highlights controls in order.
+For each highlighted input press or move the desired output control of the
+same type. Release between steps. Skip retains the current assignment.
+Esc or Cancel Remap discards an unfinished pass. Completing the pass saves
+the profile after any duplicate prompt. Reset Mappings restores the selected
+profile. Profiles can be shared by models of the same instrument type.
+
+Settings
+Auto-Start Upon OS Boot launches at Windows sign-in for the current user.
+Choose one startup destination or uncheck it for a normal start. Minimize
+destination is separate. Double-click the tray icon to reopen or right-click
+for Exit. Toggle Show Debug Mode to show or hide the simulation button.
+Keep the folder in place if auto-start is enabled. After moving it toggle
+auto-start off and on again. Check Windows Startup Apps if launch is blocked.
+Start Debug Mode.cmd runs the simulation. Simulated mappings and USB driver
+choices are temporary. App timing choices are saved per model.
+Diagnostic Mode.cmd isolates one input source. Rescan refreshes Xbox inputs
+and checks connected devices. It may briefly interrupt active mapping.
+
+
+Saved mappings, timing, preferences and logs are stored in %LOCALAPPDATA%\Rhythm Input.
+
+
+
+Full profiles
+Type a name of up to 16 characters and choose Save. Save again to update the snapshot after changing any instrument. Load restores mappings across models, polling rates, Hardware Accurate Mode, startup, minimize and tray options, and the debug button preference. Start modes take effect on the next launch. Duplicate controllers use connection slots, so connect them in the same order.
+
+Export writes the saved setup to a .riprofile file. Use Import on the receiving installation, then Load. Loading asks before changing Windows auto-start. Drivers, live device connections and PlayStation access are not transferred. To convert an older single-instrument mapping, load it on its instrument and save a full setup under a new name.
+
+Debug Mode profiles and settings are temporary. Hold an input tile to simulate it.
+Drops counts skipped raw state changes identifiable in Xbox reading history. The count resets on deselection or disconnect. Zero also appears when reading history is unavailable. History gaps, batches over 32 readings and inputs lost before Windows received them cannot be counted.
+
+
+
+Select the color wheel beside Rhythm Input to preview an accent or enter a six-digit hex color. Apply saves it to the active profile. Reset Pink restores the original color when you press Apply. Debug Mode changes are temporary.
