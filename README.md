@@ -36,7 +36,7 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 - Mad Catz Fender Telecaster
 - Logitech Wireless Guitar
 
-### Xbox 360 — Legacy Drum Kits
+### Xbox 360 — Legacy Drum Kits (Double Kick Unsupported!)
 - Rock Band 2 Drums
 - Rock Band 3 Drums
 - The Beatles: Rock Band Ludwig Drums
