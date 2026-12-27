@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>12.0</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Nefarius.Drivers.WinUSB"><HintPath>../../vendor/Nefarius.Drivers.WinUSB.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="Nefarius.Utilities.DeviceManagement"><HintPath>../../vendor/Nefarius.Utilities.DeviceManagement.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="Nefarius.ViGEm.Client"><HintPath>../../vendor/Nefarius.ViGEm.Client.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="SharpGameInput"><HintPath>../../vendor/SharpGameInput.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.Buffers"><HintPath>../../vendor/System.Buffers.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.Memory"><HintPath>../../vendor/System.Memory.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.Numerics.Vectors"><HintPath>../../vendor/System.Numerics.Vectors.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe"><HintPath>../../vendor/System.Runtime.CompilerServices.Unsafe.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.Text.Encoding.CodePages"><HintPath>../../vendor/System.Text.Encoding.CodePages.dll</HintPath><Private>true</Private></Reference>
+  </ItemGroup>
+</Project>
