@@ -21,6 +21,7 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 - Guitar Hero Live Guitar (Xbox One)
 
 ### Xbox 360 — Legacy Guitars & Basses
+*Requires the MAD CATZ Rock Band 4 - Legacy Game Controller Adapter*
 - Rock Band Fender Stratocaster
 - Rock Band 2 Fender Stratocaster
 - Rock Band 3 Fender Stratocaster
@@ -36,8 +37,9 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 - Mad Catz Fender Telecaster
 - Logitech Wireless Guitar
 
-### Xbox 360 — Legacy Drum Kits 
-(Double Kick Not Supported!)
+### Xbox 360 — Legacy Drum Kits
+*Requires the MAD CATZ Rock Band 4 - Legacy Game Controller Adapter*
+*Double Kick Not Supported!*
 - Rock Band 2 Drums
 - Rock Band 3 Drums
 - The Beatles: Rock Band Ludwig Drums
