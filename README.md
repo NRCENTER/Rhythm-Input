@@ -48,7 +48,6 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 ## Features
 - Mapping of every button, pad, cymbal, kick and more, widely customizable!!!
 - Per-instrument polling-rate
-- Support for over 25 instruments!
 - User Profiles with import and export capability!
 - UI color options!
 - Windows Game-Input captures real controller inputs and ViGEmBus maps them to a virtual XBOX 360 controller (More methods coming soon!)
