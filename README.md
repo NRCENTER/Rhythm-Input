@@ -51,7 +51,7 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 - Support for over 25 instruments!
 - User Profiles with import and export capability!
 - UI color options!
-- Windows Game-Input captures real controller inputs and ViGEmBus maps them to a virtual XBOX 360 controller (More methods coming soon!)
+- Real Instrument to Virtual XBOX 360 controller (More methods coming soon!)
 
 ## Requirements
 
@@ -64,6 +64,16 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 
 [Releases](https://github.com/NRCENTER/Rhythm-Input/releases)
 
-## Distribution & Credits
+## Credits
 
-The distribution includes third-party license notices for RB4InstrumentMapper and ViGEm Client; retain those notices with the package. Open source of this project will be made available upon first release!
+RB4 Instrument Mapper: (Newer) - Github [TheNathannator] (Original) - Github [ferkopp]
+
+- Majority of code related to Guitar / Drum compatibility with Windows!
+
+ViGEmBus: (Original) - Github [nefarius]
+
+- Use of their driver for XBOX 360 virtual controller support!
+
+## Distribution
+
+Included are third-party license notices for RB4InstrumentMapper and ViGEm Client; retain those notices with the package. This repository is open source and includes a LICENSE for clarity on how you can reuse and distribute this software...
