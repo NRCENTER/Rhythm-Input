@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Rhythm Input</AssemblyName>
+    <LangVersion>12.0</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../RB4InstrumentMapper.Core/RB4InstrumentMapper.Core.csproj" />
+    <Reference Include="Nefarius.Utilities.DeviceManagement">
+      <HintPath>../../vendor/Nefarius.Utilities.DeviceManagement.dll</HintPath>
+    </Reference>
+    <Reference Include="Nefarius.Drivers.WinUSB">
+      <HintPath>../../vendor/Nefarius.Drivers.WinUSB.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>../../vendor/System.Memory.dll</HintPath>
+    </Reference>
+    <EmbeddedResource Include="adapter" LogicalName="adapter" />
+    <EmbeddedResource Include="AccentGem.png" LogicalName="AccentGem.png" />
+    <None Update="*.cmd" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
