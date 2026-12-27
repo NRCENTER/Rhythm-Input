@@ -74,6 +74,8 @@ ViGEmBus: (Original) - Github [nefarius]
 
 - Use of their driver for XBOX 360 virtual controller support!
 
+Codex co-authored the V1.0 source upload.
+
 ## Distribution
 
 This repository is open source and includes an MIT LICENSE for clarity on how you can reuse and distribute this software...
