@@ -1,6 +1,6 @@
 ## RHYTHM INPUT
 
-Rhythm Input allows you to use certain Guitar / Drum controller instruments from games like Guitar Hero (GH) and Rockband (RB) on your Windows 11 PC! Support for more Windows OS and wider system compatibility coming in future releases!
+This Windows 11 program allows you to use certain Guitar / Drum controller instruments from games like Guitar Hero (GH) and Rock Band (RB) on your PC! Support for more Windows OS and wider overall system compatibility is coming in future releases!
 
 <img width="1407" height="964" alt="Main RI" src="https://github.com/user-attachments/assets/1045a84c-ae5a-48ce-bdd7-2fbf32b59a2b" />
 
@@ -45,11 +45,12 @@ Rhythm Input allows you to use certain Guitar / Drum controller instruments from
 - Logitech Wireless Drums
 
 ## Features
-
-- Per-model polling settings and full instrument remapping.
-- Support for over 25 instruments
-- Full setup profiles with import and export.
-- Windows Game-Input captures controller inputs and ViGEmBusmaps them to a virtual XBOX 360 controller (More methods coming soon)
+- Mapping of every button, pad, cymbal, kick and more, widely customizable!!!
+- Per-instrument polling-rate
+- Support for over 25 instruments!
+- User Profiles with import and export capability!
+- UI color options!
+- Windows Game-Input captures real controller inputs and ViGEmBus maps them to a virtual XBOX 360 controller (More methods coming soon!)
 
 ## Requirements
 
