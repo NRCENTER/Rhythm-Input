@@ -1,6 +1,6 @@
 ## RHYTHM INPUT
 
-This Windows 11 program allows you to use certain Guitar / Drum controller instruments from games like Guitar Hero (GH) and Rock Band (RB) on your PC! Support for more Windows OS and wider overall system compatibility is coming in future releases!
+This Windows 11 OS program allows you to use certain Guitar / Drum controller instruments from games like Guitar Hero (GH) and Rock Band (RB) on your PC! Support for more Windows OS and wider overall system compatibility is coming in future releases!
 
 <img width="1407" height="964" alt="Main RI" src="https://github.com/user-attachments/assets/1045a84c-ae5a-48ce-bdd7-2fbf32b59a2b" />
 
