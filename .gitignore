@@ -1,0 +1,11 @@
+.vs/
+bin/
+obj/
+artifacts/
+RhythmInputData/
+*.user
+*.suo
+*.log
+*.pcap
+*.pcapng
+*.pending
