@@ -39,7 +39,9 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 
 ### Xbox 360 — Legacy Drum Kits
 *Requires the MAD CATZ Rock Band 4 - Legacy Game Controller Adapter*
+
 *Double Kick Not Supported!*
+
 - Rock Band 2 Drums
 - Rock Band 3 Drums
 - The Beatles: Rock Band Ludwig Drums
