@@ -74,7 +74,7 @@ ViGEmBus: (Original) - Github [nefarius]
 
 - Use of their driver for XBOX 360 virtual controller support!
 
-Codex co-authored the V1.0 source upload.
+CODEX: Co-author of Rhythm Input (AI)
 
 ## Distribution
 
