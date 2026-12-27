@@ -1,38 +1,65 @@
-# Rhythm Input
+## RHYTHM INPUT
 
-**Windows x64 instrument mapping utility · Version 1.0**
+Rhythm Input allows you to use certain Guitar / Drum controller instruments from games like Guitar Hero (GH) and Rockband (RB) on your Windows 11 PC! Support for more Windows OS and wider system compatibility coming in future releases!
 
-Rhythm Input provides configurable input mapping, polling preferences and virtual controller output for supported rhythm-game instruments.
+<img width="1407" height="964" alt="Main RI" src="https://github.com/user-attachments/assets/1045a84c-ae5a-48ce-bdd7-2fbf32b59a2b" />
+
+## Supported Instruments
+
+### PDP RiffMaster
+- PDP RiffMaster (Xbox One / Series X|S)
+- PDP RiffMaster (PS4 Mode) - EXPERIMENTAL
+- PDP RiffMaster (PS5 Mode) - EXPERIMENTAL
+
+### Rock Band 4 — Xbox One
+- Mad Catz RB4 Stratocaster
+- PDP RB4 Jaguar
+- Mad Catz RB4 Drums
+- PDP RB4 Drums
+
+### Guitar Hero Live
+- Guitar Hero Live Guitar (Xbox One)
+
+### Xbox 360 — Legacy Guitars & Basses
+- Rock Band Fender Stratocaster
+- Rock Band 2 Fender Stratocaster
+- Rock Band 3 Fender Stratocaster
+- The Beatles: Rock Band Höfner Bass
+- The Beatles: Rock Band Rickenbacker 325
+- The Beatles: Rock Band Gretsch Duo Jet
+- Guitar Hero III Les Paul
+- Guitar Hero: Aerosmith Guitar
+- Guitar Hero World Tour Guitar
+- Guitar Hero 5 Guitar
+- Guitar Hero: Warriors of Rock Guitar
+- Mad Catz Fender Precision Bass
+- Mad Catz Fender Telecaster
+- Logitech Wireless Guitar
+
+### Xbox 360 — Legacy Drum Kits
+- Rock Band 2 Drums
+- Rock Band 3 Drums
+- The Beatles: Rock Band Ludwig Drums
+- Band Hero Drums
+- Guitar Hero World Tour Drums
+- Logitech Wireless Drums
 
 ## Features
 
-- Per-model polling settings and instrument remapping.
-- Support for RiffMaster, Xbox One Rock Band 4 guitars and drums, and compatible legacy instruments. PlayStation support is experimental.
-- Full setup profiles with `.riprofile` import and export.
-- Packaged and fallback Windows GameInput providers.
-- Debug simulation, diagnostic mode and capture logs.
-- Windows sign-in startup, system tray options and customizable accent colors.
+- Per-model polling settings and full instrument remapping.
+- Support for over 25 instruments
+- Full setup profiles with import and export.
+- Windows Game-Input captures controller inputs and ViGEmBusmaps them to a virtual XBOX 360 controller (More methods coming soon)
+
+## Requirements
+
+- Windows 11 OS
+- IN THE CASE THAT CONTROLLER INPUT WORKS ONLY WHEN RHYTHM INPUT IS THE FOCUSED WINDOW, GAME-INPUT REDISTRIBUTABLE [NOT TO BE CONFUSED WITH "WINDOWS GAME-INPUT"] MUST BE UNINSTALLED VIA CONTROL PANEL PROGRAMS LIST!!!
 
 ## Download
 
-Check the [Releases page](https://github.com/NRCENTER/Rhythm-Input/releases) for published builds. The V1.0 Windows x64 archive is not yet attached to a release.
-
-## Getting started
-
-1. Extract the entire distribution ZIP into a permanent folder.
-2. Keep all bundled files together, including `gameinput.dll`.
-3. Launch `Rhythm Input.exe`.
-4. Follow the ViGEmBus installation prompt if required for live output.
-5. Connect your supported instrument, configure mappings and enable Mappings.
-
-## Compatibility and troubleshooting
-
-Use the official wireless receiver for RiffMaster. Xbox One RB4 guitars and drums require an Xbox Wireless Adapter for Windows. Certain legacy and Guitar Hero Live adapters require WinUSB; use **REVERT TO XBOX DRIVER** to restore the Xbox driver after use. Double kick and the PDP Wired Legacy Adapter are unsupported.
-
-See the [user guide](docs/USER-GUIDE.md) for detailed instructions once available. Use `Open Logs.cmd` to access logs. Settings and logs are stored in `%LOCALAPPDATA%\Rhythm Input`.
-
-Report bugs or request features through [Issues](https://github.com/NRCENTER/Rhythm-Input/issues).
+[Releases](https://github.com/NRCENTER/Rhythm-Input/releases)
 
 ## Distribution and credits
 
-This repository is intended for documentation and compiled Windows distributions. Application source code is not included in the supplied V1.0 package. No open-source license for Rhythm Input itself is asserted here. The distribution includes third-party license notices for RB4InstrumentMapper and ViGEm Client; retain those notices with the package.
+The distribution includes third-party license notices for RB4InstrumentMapper and ViGEm Client; retain those notices with the package. Open source of this project will be made available upon first release!
