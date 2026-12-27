@@ -62,6 +62,6 @@ This Windows 11 OS program allows you to use certain Guitar / Drum controller in
 
 [Releases](https://github.com/NRCENTER/Rhythm-Input/releases)
 
-## Distribution and credits
+## Distribution & Credits
 
 The distribution includes third-party license notices for RB4InstrumentMapper and ViGEm Client; retain those notices with the package. Open source of this project will be made available upon first release!
